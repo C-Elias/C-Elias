@@ -1,4 +1,4 @@
-# Hi, I'm Elias Chawki
+# Hi, I'm Elias
 
 I'm a Product Manager. I work on AI search agents and LLM evaluation for enterprise SaaS. Before that: 7 years in banking and asset management.
 
